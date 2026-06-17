@@ -44,8 +44,6 @@ Elegir una carrera profesional puede ser una decisión compleja. CareerJourney b
 
 🚧 En desarrollo
 
-Actualmente se encuentra en construcción la evaluación vocacional, el sistema de puntuación y la generación de resultados personalizados.
-
 ## 📂 Estructura del proyecto
 
 ```text
