@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <title>Cuestionario - (Pendiente Insertar Numero de Pregunta Actual del Usuario con JS)</title>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Responde las preguntas y descubre las áreas profesionales más compatibles con tu perfil.">
+
+    <link rel="stylesheet" href="./css/quiz.css" />
+    <link rel="icon" type="image/png" href="./assets/icons/Career-Journey-Icon.png">
+
+    <script type="module" src="./js/quiz.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>
+           <a href="index.html">CareerJourney</a>
+        </h1>
+        <nav class="top-navegation">
+            <label for="GitHub-Repository-InNav">Explora el proyecto: </label>
+            <a href="https://github.com/Juanseto2903/CareerJourney" id="GitHub-Repository-InNav" class="Icon GitHub"
+                target="_blank" rel="noreferrer">
+                <img src="https://cdn.iconscout.com/icon/free/png-512/free-github-logo-icon-svg-download-png-8630395.png"
+                    alt="Logo GitHub" width="32" height="32">
+            </a>
+        </nav>
+    </header>
+
+    <main class="quiz-container">
+
+        <header class="quiz-header">
+
+            <h2 class="quiz-title">
+                Cuestionario
+            </h2>
+
+            <p class="quiz-description">
+                Responde cada pregunta de acuerdo con la opción que mejor te represente.
+            </p>
+
+            <button id="restart-btn">
+                Reiniciar evaluación
+            </button>
+
+        </header>
+
+        <section class="progress-section">
+
+            <div class="progress-info">
+
+                <span id="question-counter">
+                    Pregunta 1 de 25
+                </span>
+
+                <span id="progress-percentage">
+                    4%
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progress-fill"></div>
+
+            </div>
+
+        </section>
+
+        <section class="question-section">
+
+            <h2 id="question-text">
+
+                Aquí aparecerá la pregunta.
+
+            </h2>
+
+        </section>
+
+        <section id="answers-container">
+
+            <!-- Las respuestas se generan dinámicamente desde quiz.js -->
+
+        </section>
+
+        <section class="navigation-section">
+
+            <button id="previous-btn">
+                Anterior
+            </button>
+
+            <button id="next-btn">
+                Siguiente
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
